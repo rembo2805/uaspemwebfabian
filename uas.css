@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: #111;
+    color: white;
+}
+
+.banner {
+    background-image: url('gambar/spiderman bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+}
+
+.banner h1 {
+    font-size: 48px;
+    letter-spacing: 4px;
+}
+
+.banner p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.banner span {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+
+nav {
+    background: black;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: red;
+}
+
+.content {
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.gallery div {
+    width: 200px;
+    text-align: center;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea, button {
+    padding: 8px;
+}
+
+button {
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background: black;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
